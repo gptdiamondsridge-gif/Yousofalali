@@ -18,6 +18,8 @@ I build the layer that makes autonomous systems accountable: **authority, contai
 
 ### [QAT — the proof-of-effect layer for AI agents](https://github.com/Yousofalali/qat)
 
+**Current release:** [QAT v2.6.0 — 11 assets](https://github.com/Yousofalali/qat/releases/tag/v2.6.0) · [All releases](https://github.com/Yousofalali/qat/releases) · [Product page](https://qat.steadywrk.app)
+
 QAT turns a consequential agent action into an **effect transaction**:
 
 ```
