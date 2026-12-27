@@ -20,6 +20,12 @@ An open-source Nintendo Switch 2 emulator tuned for integrated GPUs and handheld
 
 **Explore:** [Project site and downloads](https://yousofalali.github.io/guarana/) · [Source and contribution guide](https://github.com/Yousofalali/guarana)
 
+### [Proteus — a GPU terminal and system of record](https://github.com/Yousofalali/proteus)
+
+An experimental Windows terminal in Rust that journals sessions, observes child processes, supports undoable commands, and exposes real terminal sessions to MCP agents. It is an observability tool, not a command sandbox.
+
+**Explore:** [README and demos](https://github.com/Yousofalali/proteus#readme) · [Releases](https://github.com/Yousofalali/proteus/releases) · [Roadmap](https://github.com/Yousofalali/proteus/blob/main/forge/roadmap.md)
+
 ## What I build
 
 - **Agent systems and security architecture** — capability-based scope, deterministic allow/deny/review policy, MCP integration, audit trails, and offline verification.
@@ -29,14 +35,14 @@ An open-source Nintendo Switch 2 emulator tuned for integrated GPUs and handheld
 - **Developer experience and delivery** — Python tooling, WebAssembly demos, release automation, installation paths, technical documentation, and reproducible tests.
 - **Product architecture** — taking a complicated technical problem from system design through working software, real measurements, and a clear user path.
 
-**Core technologies:** Rust · C++ · Python · Kotlin · JavaScript · WebAssembly · Vulkan · SQLite · MCP · GitHub Actions
+**Core technologies:** Rust · C++ · Python · Kotlin · JavaScript · WebAssembly · Vulkan · wgpu · SQLite · MCP · GitHub Actions
 
 ## How I work
 
-I prefer measurable results over impressive-sounding claims. In QAT and Guarana, performance and security statements are tied to documented methods, testable behavior, and explicit limitations. I build locally useful tools, publish the source, and welcome focused issues and contributions.
+I prefer measurable results over impressive-sounding claims. In QAT, Guarana, and Proteus, performance and security statements are tied to documented methods, testable behavior, and explicit limitations. I build locally useful tools, publish the source, and welcome focused issues and contributions.
 
 ## Connect
 
 - **STEADYWRK:** [steadywrk.app](https://steadywrk.app/)
 - **Profile and contact:** [steadywrk.app/yousof](https://steadywrk.app/yousof)
-- **GitHub projects:** [QAT](https://github.com/Yousofalali/qat) · [Guarana](https://github.com/Yousofalali/guarana)
+- **GitHub projects:** [QAT](https://github.com/Yousofalali/qat) · [Guarana](https://github.com/Yousofalali/guarana) · [Proteus](https://github.com/Yousofalali/proteus)
