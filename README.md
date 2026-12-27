@@ -103,7 +103,7 @@ I prefer measurable results to impressive-sounding claims. In QAT, Guarana and P
 ## Connect
 
 - **STEADYWORK:** [steadywrk.app](https://steadywrk.app/)
-- **Profile and contact:** [steadywrk.app/yousof](https://steadywrk.app/yousof)
+- **Profile and contact:** [yousof.steadywrk.app](https://yousof.steadywrk.app)
 - **GitHub:** [QAT](https://github.com/Yousofalali/qat) · [Guarana](https://github.com/Yousofalali/guarana) · [Proteus](https://github.com/Yousofalali/proteus)
 - **Full public index:** [SteadyWrk Network Registry](https://yousofalali.github.io/network-registry/) — every live surface, release and repository in one place.
 - **Press/research:** hello@steadywrk.app
