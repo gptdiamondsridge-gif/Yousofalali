@@ -49,7 +49,7 @@ The Rust workspace already contains a signed Agent Flight Recorder, default-deny
 
 **Live demo (no install, nothing uploaded):** [Watch the trial. Then check the proof. — QAT Proof Theatre](https://yousofalali.github.io/qat/aegis.html).
 
-**Windows x64 preview build:** [QAT Aegis preview 2](https://github.com/gptdiamondsridge-gif/qat/releases/tag/v2.5.1-aegis-preview.2) (zip with composition + binaries + SHA256SUMS).
+**Windows x64 download:** [QAT v2.6.0](https://github.com/Yousofalali/qat/releases/tag/v2.6.0) (11 assets, checksums published).
 
 The research behind the next step is public too: [Pliny the Liberator, BT6 and the Fable 5 evidence dispute](https://github.com/Yousofalali/qat/blob/main/research/11-pliny-liberation.md), and the [design brief for Trust Receipts for AI red-team claims](https://github.com/Yousofalali/qat/blob/main/docs/AI_REDTEAM_EVIDENCE.md). The first build’s adversarial review found four critical Windows issues; all four reproduced exploits are blocked in the current tree, and the [remediation and residual risks](https://github.com/Yousofalali/qat/blob/main/research/08-aegis-redteam-remediation.md) are published.
 
@@ -97,7 +97,6 @@ I prefer measurable results to impressive-sounding claims. In QAT, Guarana and P
 
 ## More public work
 
-- **[SteadyWrk Network Registry](https://yousofalali.github.io/network-registry/)** — every live surface, release and repository in one verified index.
 - **Live products:** [Spend Firewall](https://spend.steadywrk.app) · [Agent Index](https://agents.steadywrk.app) · [Studio](https://studio.steadywrk.app) · [Advisory](https://advisory.steadywrk.app) · [Founder page](https://yousof.steadywrk.app) · [Storefront](https://steadywrk.app)
 - **Showcases:** [Jordan at Night](https://yousofalali.github.io/jordan-at-night/) · [Jordan AI Noise](https://yousofalali.github.io/jordan-ai-noise/) · [SteadyWrk overview](https://yousofalali.github.io/steadywrk-fusion/)
 - **Open tools and demos:** [GZAL GODLIKE P0](https://github.com/Yousofalali/gzal-godlike) · [Yansooni demo](https://yousofalali.github.io/yansooni-demo/)
@@ -107,5 +106,4 @@ I prefer measurable results to impressive-sounding claims. In QAT, Guarana and P
 - **STEADYWORK:** [steadywrk.app](https://steadywrk.app/)
 - **Profile and contact:** [yousof.steadywrk.app](https://yousof.steadywrk.app)
 - **GitHub:** [QAT](https://github.com/Yousofalali/qat) · [Guarana](https://github.com/Yousofalali/guarana) · [Proteus](https://github.com/Yousofalali/proteus)
-- **Full public index:** [SteadyWrk Network Registry](https://yousofalali.github.io/network-registry/) — every live surface, release and repository in one place.
 - **Press/research:** hello@steadywrk.app
