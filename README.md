@@ -18,7 +18,22 @@ bounded trial → real-effect diff → policy verdict → commit/rollback → si
 
 The Rust workspace already contains a signed Agent Flight Recorder, default-deny capability scopes, an MCP firewall, OS confinement (Windows AppContainer/Job Object, Linux Landlock/seccomp), deterministic policy, replay and offline `.qat-proof` bundles. The new **QAT Aegis** layer adds proof-of-effect receipts and a browser Lens that recomputes the evidence; **QAT Oracle** adds signed human escalation; **QAT Probe** adds deterministic MCP proof-of-finding.
 
-**Start here:** `qat aegis demo` · [Architecture](https://github.com/Yousofalali/qat/blob/main/docs/AEGIS_ARCHITECTURE.md) · [Proof-of-effect guide](https://github.com/Yousofalali/qat/blob/main/docs/AEGIS.md) · [Install](https://github.com/Yousofalali/qat/blob/main/docs/INSTALL.md) · [Browser Lens](https://github.com/Yousofalali/qat/blob/main/docs/aegis.html)
+<p align="center">
+  <a href="https://github.com/gptdiamondsridge-gif/qat/blob/feat/aegis-omega/docs/aegis.html"><img src="https://raw.githubusercontent.com/gptdiamondsridge-gif/qat/feat/aegis-omega/docs/assets/aegis/proof-theatre-stage.png" width="860" alt="QAT Aegis Proof Theatre — replaying a trial effect by effect, with independent browser verification" /></a>
+</p>
+
+**Three weapons, one witness:**
+
+- **Aegis** — bounded trial → real-effect diff → policy verdict → commit/rollback → signed proof a stranger can recompute.
+- **Probe** — deterministic MCP proof-of-finding with a canary-effect oracle, minimization, redaction and signed PoF.
+- **Oracle** — `human.escalate_signed` over MCP: a named operator’s Ed25519 decision bound to one exact action, risk tier and expiry.
+- **Lens** — the browser Proof Theatre that replays the evidence and invites you to forge it.
+
+**Start here:** `qat aegis demo` · [Architecture](https://github.com/gptdiamondsridge-gif/qat/blob/feat/aegis-omega/docs/AEGIS_ARCHITECTURE.md) · [Proof-of-effect guide](https://github.com/gptdiamondsridge-gif/qat/blob/feat/aegis-omega/docs/AEGIS.md) · [Browser Lens](https://github.com/gptdiamondsridge-gif/qat/blob/feat/aegis-omega/docs/aegis.html) · [Install](https://github.com/Yousofalali/qat/blob/main/docs/INSTALL.md)
+
+**Review the preview:** [QAT PR #83 — Aegis proof-of-effect, Lens, Probe, Oracle and evidence engine](https://github.com/Yousofalali/qat/pull/83).
+
+The research behind the next step is public too: [Pliny the Liberator, BT6 and the Fable 5 evidence dispute](https://github.com/gptdiamondsridge-gif/qat/blob/feat/aegis-omega/research/11-pliny-liberation.md), and the [design brief for Trust Receipts for AI red-team claims](https://github.com/gptdiamondsridge-gif/qat/blob/feat/aegis-omega/docs/AI_REDTEAM_EVIDENCE.md). The first build’s adversarial review found four critical Windows issues; all four reproduced exploits are blocked in the current tree, and the [remediation and residual risks](https://github.com/gptdiamondsridge-gif/qat/blob/feat/aegis-omega/research/08-aegis-redteam-remediation.md) are published.
 
 If you run agents in production, I want to hear how you would attack this. If it cannot survive your red team, the claim is not ready.
 
@@ -38,7 +53,7 @@ An experimental Windows terminal in Rust that journals sessions, observes child 
 
 The agent economy has gateways that decide **before** an action and logs that describe it **afterwards**. Neither proves what changed. The missing object is the **effect transaction**: a portable, offline-verifiable record that binds authority, isolation, observed effects, a policy verdict, settlement and a named human decision where one is needed.
 
-That is what QAT Aegis is for. The long version is in [the architecture](https://github.com/Yousofalali/qat/blob/main/docs/AEGIS_ARCHITECTURE.md).
+That is what QAT Aegis is for. The long version is in [the architecture](https://github.com/gptdiamondsridge-gif/qat/blob/feat/aegis-omega/docs/AEGIS_ARCHITECTURE.md).
 
 ## What I work on
 
